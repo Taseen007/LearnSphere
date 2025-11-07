@@ -1,0 +1,332 @@
+LearnSphere - Complete Project Structure
+
+learnsphere/
+├── 📁 backend
+│   ├── 📁 learnsphere-platform
+│   │   ├── src/main/java/com/learnsphere/
+│   │   │   ├── 📁 config
+│   │   │   │   ├── MongoConfig.java
+│   │   │   │   ├── SecurityConfig.java
+│   │   │   │   ├── WebConfig.java
+│   │   │   │   ├── SwaggerConfig.java
+│   │   │   │   └── RedisConfig.java
+│   │   │   ├── 📁 controller
+│   │   │   │   ├── UserController.java
+│   │   │   │   ├── CourseController.java
+│   │   │   │   ├── LearningPathController.java
+│   │   │   │   ├── ProjectController.java
+│   │   │   │   ├── SkillController.java
+│   │   │   │   ├── AnalyticsController.java
+│   │   │   │   └── MentorController.java
+│   │   │   ├── 📁 model
+│   │   │   │   ├── 📁 user
+│   │   │   │   │   ├── User.java
+│   │   │   │   │   ├── Student.java
+│   │   │   │   │   ├── Instructor.java
+│   │   │   │   │   ├── Mentor.java
+│   │   │   │   │   └── UserProgress.java
+│   │   │   │   ├── 📁 course
+│   │   │   │   │   ├── Course.java
+│   │   │   │   │   ├── Module.java
+│   │   │   │   │   ├── Lesson.java
+│   │   │   │   │   ├── Content.java
+│   │   │   │   │   └── Enrollment.java
+│   │   │   │   ├── 📁 learning
+│   │   │   │   │   ├── LearningPath.java
+│   │   │   │   │   ├── Milestone.java
+│   │   │   │   │   ├── Skill.java
+│   │   │   │   │   └── SkillGraph.java
+│   │   │   │   ├── 📁 project
+│   │   │   │   │   ├── Project.java
+│   │   │   │   │   ├── ProjectSubmission.java
+│   │   │   │   │   ├── Review.java
+│   │   │   │   │   └── Team.java
+│   │   │   │   ├── 📁 assessment
+│   │   │   │   │   ├── Quiz.java
+│   │   │   │   │   ├── Question.java
+│   │   │   │   │   ├── Assignment.java
+│   │   │   │   │   └── Verification.java
+│   │   │   │   ├── 📁 analytics
+│   │   │   │   │   ├── LearningAnalytics.java
+│   │   │   │   │   ├── ProgressTracker.java
+│   │   │   │   │   └── Recommendation.java
+│   │   │   │   └── 📁 community
+│   │   │   │       ├── Discussion.java
+│   │   │   │       ├── Comment.java
+│   │   │   │       ├── Message.java
+│   │   │   │       └── Notification.java
+│   │   │   ├── 📁 repository
+│   │   │   │   ├── UserRepository.java
+│   │   │   │   ├── CourseRepository.java
+│   │   │   │   ├── LearningPathRepository.java
+│   │   │   │   ├── ProjectRepository.java
+│   │   │   │   ├── SkillRepository.java
+│   │   │   │   ├── EnrollmentRepository.java
+│   │   │   │   └── AnalyticsRepository.java
+│   │   │   ├── 📁 service
+│   │   │   │   ├── 📁 impl
+│   │   │   │   │   ├── UserServiceImpl.java
+│   │   │   │   │   ├── CourseServiceImpl.java
+│   │   │   │   │   ├── LearningPathServiceImpl.java
+│   │   │   │   │   ├── ProjectServiceImpl.java
+│   │   │   │   │   ├── SkillServiceImpl.java
+│   │   │   │   │   ├── AnalyticsServiceImpl.java
+│   │   │   │   │   └── RecommendationServiceImpl.java
+│   │   │   │   ├── UserService.java
+│   │   │   │   ├── CourseService.java
+│   │   │   │   ├── LearningPathService.java
+│   │   │   │   ├── ProjectService.java
+│   │   │   │   ├── SkillService.java
+│   │   │   │   ├── AnalyticsService.java
+│   │   │   │   └── RecommendationService.java
+│   │   │   ├── 📁 dto
+│   │   │   │   ├── 📁 request
+│   │   │   │   │   ├── UserRequest.java
+│   │   │   │   │   ├── CourseRequest.java
+│   │   │   │   │   ├── ProjectRequest.java
+│   │   │   │   │   └── LearningPathRequest.java
+│   │   │   │   ├── 📁 response
+│   │   │   │   │   ├── UserResponse.java
+│   │   │   │   │   ├── CourseResponse.java
+│   │   │   │   │   ├── ProjectResponse.java
+│   │   │   │   │   └── AnalyticsResponse.java
+│   │   │   │   └── 📁 mapper
+│   │   │   │       ├── UserMapper.java
+│   │   │   │       ├── CourseMapper.java
+│   │   │   │       └── ProjectMapper.java
+│   │   │   ├── 📁 security
+│   │   │   │   ├── JwtUtil.java
+│   │   │   │   ├── AuthTokenFilter.java
+│   │   │   │   ├── AuthEntryPoint.java
+│   │   │   │   └── UserDetailsServiceImpl.java
+│   │   │   ├── 📁 exception
+│   │   │   │   ├── GlobalExceptionHandler.java
+│   │   │   │   ├── ResourceNotFoundException.java
+│   │   │   │   ├── DuplicateResourceException.java
+│   │   │   │   └── ValidationException.java
+│   │   │   ├── 📁 util
+│   │   │   │   ├── Constants.java
+│   │   │   │   ├── Helpers.java
+│   │   │   │   ├── Validators.java
+│   │   │   │   └── ProgressCalculator.java
+│   │   │   └── 📁 scheduler
+│   │   │       ├── AnalyticsScheduler.java
+│   │   │       ├── NotificationScheduler.java
+│   │   │       └── CleanupScheduler.java
+│   │   ├── src/main/resources/
+│   │   │   ├── application.yml
+│   │   │   ├── application-dev.yml
+│   │   │   ├── application-prod.yml
+│   │   │   ├── logback-spring.xml
+│   │   │   └── 📁 static (for file templates)
+│   │   ├── pom.xml
+│   │   └── Dockerfile
+│   ├── 📁 ml-recommendation-service
+│   │   ├── src/main/java/com/learnsphere/ml/
+│   │   │   ├── RecommendationController.java
+│   │   │   ├── RecommendationEngine.java
+│   │   │   ├── SkillGapAnalyzer.java
+│   │   │   ├── ContentRecommender.java
+│   │   │   └── PathOptimizer.java
+│   │   ├── src/main/python/
+│   │   │   ├── 📁 models
+│   │   │   │   ├── collaborative_filtering.py
+│   │   │   │   ├── content_based.py
+│   │   │   │   └── skill_analyzer.py
+│   │   │   ├── 📁 utils
+│   │   │   │   ├── data_processor.py
+│   │   │   │   └── model_utils.py
+│   │   │   └── requirements.txt
+│   │   ├── Dockerfile
+│   │   └── pom.xml
+│   ├── 📁 notification-service
+│   │   ├── src/main/java/com/learnsphere/notification/
+│   │   │   ├── NotificationController.java
+│   │   │   ├── EmailService.java
+│   │   │   ├── PushNotificationService.java
+│   │   │   └── NotificationScheduler.java
+│   │   ├── Dockerfile
+│   │   └── pom.xml
+│   └── 📁 api-gateway
+│       ├── src/main/java/com/learnsphere/gateway/
+│       │   ├── GatewayConfig.java
+│       │   ├── SecurityConfig.java
+│       │   └── RouteConfig.java
+│       ├── Dockerfile
+│       └── pom.xml
+├── 📁 frontend
+│   ├── 📁 learnsphere-web
+│   │   ├── public/
+│   │   │   ├── index.html
+│   │   │   ├── favicon.ico
+│   │   │   └── manifest.json
+│   │   ├── src/
+│   │   │   ├── 📁 components
+│   │   │   │   ├── 📁 common
+│   │   │   │   │   ├── Header.jsx
+│   │   │   │   │   ├── Footer.jsx
+│   │   │   │   │   ├── Navbar.jsx
+│   │   │   │   │   ├── Sidebar.jsx
+│   │   │   │   │   └── LoadingSpinner.jsx
+│   │   │   │   ├── 📁 auth
+│   │   │   │   │   ├── Login.jsx
+│   │   │   │   │   ├── Register.jsx
+│   │   │   │   │   └── ForgotPassword.jsx
+│   │   │   │   ├── 📁 dashboard
+│   │   │   │   │   ├── StudentDashboard.jsx
+│   │   │   │   │   ├── InstructorDashboard.jsx
+│   │   │   │   │   └── AdminDashboard.jsx
+│   │   │   │   ├── 📁 learning
+│   │   │   │   │   ├── CourseCard.jsx
+│   │   │   │   │   ├── CoursePlayer.jsx
+│   │   │   │   │   ├── ProgressTracker.jsx
+│   │   │   │   │   └── LearningPath.jsx
+│   │   │   │   ├── 📁 projects
+│   │   │   │   │   ├── ProjectCard.jsx
+│   │   │   │   │   ├── ProjectDetails.jsx
+│   │   │   │   │   └── ProjectSubmission.jsx
+│   │   │   │   ├── 📁 community
+│   │   │   │   │   ├── DiscussionForum.jsx
+│   │   │   │   │   ├── ChatInterface.jsx
+│   │   │   │   │   └── MentorCard.jsx
+│   │   │   │   └── 📁 analytics
+│   │   │   │       ├── ProgressChart.jsx
+│   │   │   │       ├── SkillRadar.jsx
+│   │   │   │       └── LearningStats.jsx
+│   │   │   ├── 📁 pages
+│   │   │   │   ├── Home.jsx
+│   │   │   │   ├── Courses.jsx
+│   │   │   │   ├── Projects.jsx
+│   │   │   │   ├── LearningPaths.jsx
+│   │   │   │   ├── Community.jsx
+│   │   │   │   ├── Profile.jsx
+│   │   │   │   └── Analytics.jsx
+│   │   │   ├── 📁 services
+│   │   │   │   ├── api.js
+│   │   │   │   ├── auth.js
+│   │   │   │   ├── courses.js
+│   │   │   │   ├── projects.js
+│   │   │   │   └── analytics.js
+│   │   │   ├── 📁 context
+│   │   │   │   ├── AuthContext.js
+│   │   │   │   ├── LearningContext.js
+│   │   │   │   └── NotificationContext.js
+│   │   │   ├── 📁 hooks
+│   │   │   │   ├── useAuth.js
+│   │   │   │   ├── useCourses.js
+│   │   │   │   ├── useProjects.js
+│   │   │   │   └── useAnalytics.js
+│   │   │   ├── 📁 utils
+│   │   │   │   ├── constants.js
+│   │   │   │   ├── helpers.js
+│   │   │   │   └── validators.js
+│   │   │   ├── 📁 styles
+│   │   │   │   ├── index.css
+│   │   │   │   ├── components/
+│   │   │   │   └── pages/
+│   │   │   └── App.jsx
+│   │   ├── package.json
+│   │   ├── Dockerfile
+│   │   └── nginx.conf
+│   └── 📁 learnsphere-mobile (Future)
+├── 📁 infrastructure
+│   ├── 📁 docker
+│   │   ├── docker-compose.yml
+│   │   ├── docker-compose.dev.yml
+│   │   ├── docker-compose.prod.yml
+│   │   ├── 📁 mongodb
+│   │   │   ├── Dockerfile
+│   │   │   ├── init.js
+│   │   │   └── mongo.conf
+│   │   ├── 📁 redis
+│   │   │   └── redis.conf
+│   │   └── 📁 nginx
+│   │       └── nginx.conf
+│   ├── 📁 kubernetes (Future)
+│   │   ├── deployments/
+│   │   ├── services/
+│   │   ├── configmaps/
+│   │   └── secrets/
+│   └── 📁 monitoring
+│       ├── prometheus.yml
+│       ├── grafana/
+│       └── alerts.yml
+├── 📁 docs
+│   ├── API_DOCUMENTATION.md
+│   ├── SETUP_GUIDE.md
+│   ├── DEPLOYMENT.md
+│   ├── ARCHITECTURE.md
+│   └── 📁 api-specs
+│       ├── openapi.yaml
+│       └── postman-collection.json
+├── 📁 scripts
+│   ├── setup.sh
+│   ├── deploy.sh
+│   ├── backup.sh
+│   └── 📁 database
+│       ├── init-mongo.js
+│       ├── sample-data.js
+│       └── migrations/
+├── 📁 tests
+│   ├── 📁 backend-tests
+│   │   ├── unit/
+│   │   ├── integration/
+│   │   └── performance/
+│   ├── 📁 frontend-tests
+│   │   ├── unit/
+│   │   ├── integration/
+│   │   └── e2e/
+│   └── 📁 api-tests
+│       ├── postman/
+│       └── load-testing/
+└── 📁 config
+    ├── ci-cd/
+    │   ├── github-actions/
+    │   └── jenkins/
+    ├── code-quality/
+    │   ├── checkstyle.xml
+    │   ├── sonar-project.properties
+    │   └── eslintrc.js
+    └── environment/
+        ├── .env.dev
+        ├── .env.prod
+        └── .env.local
+
+
+Key MongoDB Collections Structure:
+
+📊 Collections:
+├── users
+├── courses
+├── learning_paths
+├── projects
+├── enrollments
+├── skills
+├── progress_tracking
+├── discussions
+├── notifications
+├── analytics_events
+└── system_logs
+
+Microservices Architecture:
+🌐 Services:
+├── 🎯 Main Platform Service (Spring Boot + MongoDB)
+├── 🤖 ML Recommendation Service (Python + Spring Boot)
+├── 📧 Notification Service (Spring Boot + Redis)
+├── 🔍 Search Service (Spring Boot + Elasticsearch)
+├── 🌐 API Gateway (Spring Cloud Gateway)
+└── 📊 Analytics Service (Spring Boot + MongoDB)
+Technology Stack:
+🛠️ Tech Stack:
+├── Backend: Spring Boot 3, Spring Security, Spring Data MongoDB
+├── Database: MongoDB with Atlas Search
+├── Cache: Redis
+├── Message Broker: RabbitMQ (optional)
+├── Frontend: React.js, Tailwind CSS
+├── ML: Python, scikit-learn, FastAPI
+├── Deployment: Docker, Docker Compose
+├── Monitoring: Prometheus, Grafana
+└── CI/CD: GitHub Actions
+
+
+

@@ -1,0 +1,43 @@
+# Java / Maven
+/target/
+**/target/
+*.class
+*.jar
+*.war
+/*.iml
+/.mvn/
+
+# Node
+node_modules/
+dist/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln
+
+# Docker
+docker-compose.override.yml
+*.tar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive
+secrets/
+*.pem
+*.key
