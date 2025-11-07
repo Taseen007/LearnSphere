@@ -54,10 +54,25 @@
       <artifactId>spring-boot-starter-actuator</artifactId>
     </dependency>
 
+    <!-- Pin Jackson databind to a safe patch release (keeps within 2.19.x series) -->
+    <dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+      <version>2.19.4</version>
+    </dependency>
+
+    <!-- Pin Micrometer core to a safe patch release compatible with Micrometer Jakarta 1.15.x -->
+    <dependency>
+      <groupId>io.micrometer</groupId>
+      <artifactId>micrometer-core</artifactId>
+      <version>1.15.2</version>
+    </dependency>
+
     <!-- Lombok (optional developer convenience) -->
     <dependency>
       <groupId>org.projectlombok</groupId>
       <artifactId>lombok</artifactId>
+      <version>1.18.42</version>
       <optional>true</optional>
     </dependency>
 
